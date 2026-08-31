@@ -1,0 +1,4 @@
+# dsh-git-status bundle：向组合挂 Node half（状态/分支/切换路由）
+- insert:
+    - id: git-status
+      name: 'dsh-git-status'
